@@ -1,0 +1,5 @@
+inbound_status,flights,late_departure_pct,median_departure_delay_min
+1 First flight of the day,886690,12.6,-4.0
+2 Plane arrived on time,2128558,16.0,-2.0
+3 Plane arrived 15-59 min late,378977,71.4,27.0
+4 Plane arrived 60+ min late,188900,86.3,81.0

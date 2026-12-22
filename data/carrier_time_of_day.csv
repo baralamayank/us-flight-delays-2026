@@ -1,0 +1,13 @@
+carrier_code,carrier_name,late_pct_dep_before_9am,late_pct_dep_5_to_10pm
+WN,Southwest,8.6,46.6
+G4,Allegiant,9.8,44.0
+AA,American,12.7,40.1
+B6,JetBlue,11.5,38.9
+F9,Frontier,15.3,38.3
+OH,PSA,13.0,36.8
+UA,United,11.8,34.3
+YX,Republic,9.3,30.3
+DL,Delta,9.5,27.9
+OO,SkyWest,13.1,27.7
+MQ,Envoy,10.0,26.1
+AS,Alaska,12.2,24.7

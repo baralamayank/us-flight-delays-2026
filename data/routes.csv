@@ -1,0 +1,109 @@
+route,origin,dest,origin_city,dest_city,flights,late_arrival_pct,cancel_rate_pct,avg_arrival_delay_min
+SAN-SFO,SAN,SFO,"San Diego, CA","San Francisco, CA",3892,54.6,1.05,29.2
+LAS-SFO,LAS,SFO,"Las Vegas, NV","San Francisco, CA",3238,52.4,0.74,30.4
+SEA-SFO,SEA,SFO,"Seattle, WA","San Francisco, CA",3778,50.3,0.71,25.2
+SFO-SAN,SFO,SAN,"San Francisco, CA","San Diego, CA",3855,49.9,1.14,28.2
+LAX-SFO,LAX,SFO,"Los Angeles, CA","San Francisco, CA",6581,48.6,0.43,24.1
+PHX-SAN,PHX,SAN,"Phoenix, AZ","San Diego, CA",3193,41.4,1.03,19.1
+SFO-LAS,SFO,LAS,"San Francisco, CA","Las Vegas, NV",3241,40.5,0.68,23.2
+ORD-SFO,ORD,SFO,"Chicago, IL","San Francisco, CA",3388,37.3,0.77,22.2
+DEN-SAN,DEN,SAN,"Denver, CO","San Diego, CA",3197,36.2,0.78,15.6
+SFO-LAX,SFO,LAX,"San Francisco, CA","Los Angeles, CA",6585,36.2,0.43,16.4
+SFO-SEA,SFO,SEA,"San Francisco, CA","Seattle, WA",3778,35.7,0.64,13.5
+ORD-BOS,ORD,BOS,"Chicago, IL","Boston, MA",4638,35.1,2.31,22.4
+SAN-PHX,SAN,PHX,"San Diego, CA","Phoenix, AZ",3160,34.6,1.42,16.7
+DFW-LGA,DFW,LGA,"Dallas/Fort Worth, TX","New York, NY",3253,34.1,4.18,20.6
+DFW-DEN,DFW,DEN,"Dallas/Fort Worth, TX","Denver, CO",3234,33.5,1.18,20.3
+LGA-ORD,LGA,ORD,"New York, NY","Chicago, IL",5978,32.7,4.32,23.0
+ORD-SEA,ORD,SEA,"Chicago, IL","Seattle, WA",3408,31.7,0.82,14.4
+JFK-SFO,JFK,SFO,"New York, NY","San Francisco, CA",3684,31.6,2.06,12.1
+ORD-LGA,ORD,LGA,"Chicago, IL","New York, NY",5977,30.9,4.22,19.1
+ATL-ORD,ATL,ORD,"Atlanta, GA","Chicago, IL",3703,30.8,1.89,19.9
+DFW-ORD,DFW,ORD,"Dallas/Fort Worth, TX","Chicago, IL",4070,30.8,1.92,17.8
+ORD-DFW,ORD,DFW,"Chicago, IL","Dallas/Fort Worth, TX",4077,30.7,1.74,18.2
+ATL-DCA,ATL,DCA,"Atlanta, GA","Washington, DC",3437,30.5,3.0,18.1
+LGA-DFW,LGA,DFW,"New York, NY","Dallas/Fort Worth, TX",3253,30.2,4.15,19.1
+ATL-MCO,ATL,MCO,"Atlanta, GA","Orlando, FL",4136,30.1,0.97,20.4
+LAS-DEN,LAS,DEN,"Las Vegas, NV","Denver, CO",3580,30.0,0.75,15.4
+DEN-DFW,DEN,DFW,"Denver, CO","Dallas/Fort Worth, TX",3235,30.0,1.24,20.5
+ORD-DCA,ORD,DCA,"Chicago, IL","Washington, DC",3982,29.9,2.54,20.0
+DEN-PHX,DEN,PHX,"Denver, CO","Phoenix, AZ",4388,29.8,0.66,16.0
+ATL-MIA,ATL,MIA,"Atlanta, GA","Miami, FL",3084,29.7,1.62,19.9
+LGA-BOS,LGA,BOS,"New York, NY","Boston, MA",4037,29.7,5.47,12.0
+DEN-LAS,DEN,LAS,"Denver, CO","Las Vegas, NV",3573,29.5,0.56,15.8
+ORD-LAX,ORD,LAX,"Chicago, IL","Los Angeles, CA",4243,29.5,0.85,17.3
+DCA-BOS,DCA,BOS,"Washington, DC","Boston, MA",4653,29.4,4.64,15.5
+DEN-ORD,DEN,ORD,"Denver, CO","Chicago, IL",3494,29.4,1.12,18.6
+PHX-DEN,PHX,DEN,"Phoenix, AZ","Denver, CO",4334,29.3,0.48,14.4
+ATL-DFW,ATL,DFW,"Atlanta, GA","Dallas/Fort Worth, TX",3264,29.3,1.78,19.7
+BOS-ORD,BOS,ORD,"Boston, MA","Chicago, IL",4636,28.9,2.26,18.2
+DFW-LAX,DFW,LAX,"Dallas/Fort Worth, TX","Los Angeles, CA",3194,28.8,1.38,14.3
+ORD-EWR,ORD,EWR,"Chicago, IL","Newark, NJ",3269,28.8,3.43,18.3
+LAX-LAS,LAX,LAS,"Los Angeles, CA","Las Vegas, NV",4090,28.7,0.32,14.1
+ATL-LGA,ATL,LGA,"Atlanta, GA","New York, NY",4047,28.5,3.9,18.4
+ATL-TPA,ATL,TPA,"Atlanta, GA","Tampa, FL",3234,28.5,0.77,14.8
+SAN-DEN,SAN,DEN,"San Diego, CA","Denver, CO",3163,28.1,0.89,10.8
+DCA-ORD,DCA,ORD,"Washington, DC","Chicago, IL",3988,28.0,3.08,18.1
+DEN-SEA,DEN,SEA,"Denver, CO","Seattle, WA",3603,27.9,0.39,11.1
+SFO-ORD,SFO,ORD,"San Francisco, CA","Chicago, IL",3385,27.9,0.62,14.4
+SFO-JFK,SFO,JFK,"San Francisco, CA","New York, NY",3684,27.8,2.06,12.3
+EWR-ORD,EWR,ORD,"Newark, NJ","Chicago, IL",3268,27.7,3.4,16.6
+DFW-ATL,DFW,ATL,"Dallas/Fort Worth, TX","Atlanta, GA",3262,27.7,1.84,16.4
+MIA-ATL,MIA,ATL,"Miami, FL","Atlanta, GA",3084,27.4,1.59,15.6
+PHX-LAS,PHX,LAS,"Phoenix, AZ","Las Vegas, NV",3035,27.3,0.92,13.5
+SEA-DEN,SEA,DEN,"Seattle, WA","Denver, CO",3609,27.2,0.28,9.6
+MSP-ORD,MSP,ORD,"Minneapolis, MN","Chicago, IL",3438,27.1,2.24,16.7
+LAX-HNL,LAX,HNL,"Los Angeles, CA","Honolulu, HI",3045,27.0,0.66,11.5
+LAS-LAX,LAS,LAX,"Las Vegas, NV","Los Angeles, CA",4078,26.9,0.44,13.0
+ORD-ATL,ORD,ATL,"Chicago, IL","Atlanta, GA",3701,26.8,1.65,14.9
+FLL-ATL,FLL,ATL,"Fort Lauderdale, FL","Atlanta, GA",3437,26.6,1.77,13.8
+ATL-FLL,ATL,FLL,"Atlanta, GA","Fort Lauderdale, FL",3438,26.4,1.63,11.7
+JFK-LAX,JFK,LAX,"New York, NY","Los Angeles, CA",5295,26.3,2.51,10.9
+LAS-PHX,LAS,PHX,"Las Vegas, NV","Phoenix, AZ",3015,26.3,0.73,11.7
+BOS-DCA,BOS,DCA,"Boston, MA","Washington, DC",4654,26.3,4.02,11.4
+ORD-MSP,ORD,MSP,"Chicago, IL","Minneapolis, MN",3436,26.1,2.18,11.8
+ATL-EWR,ATL,EWR,"Atlanta, GA","Newark, NJ",3056,26.1,3.4,17.0
+ORD-DEN,ORD,DEN,"Chicago, IL","Denver, CO",3498,26.0,1.06,13.4
+ATL-PHL,ATL,PHL,"Atlanta, GA","Philadelphia, PA",3194,25.9,2.47,17.5
+ORD-IAH,ORD,IAH,"Chicago, IL","Houston, TX",3327,25.8,0.99,10.5
+DCA-ATL,DCA,ATL,"Washington, DC","Atlanta, GA",3437,25.7,3.14,14.0
+MCO-ATL,MCO,ATL,"Orlando, FL","Atlanta, GA",4132,25.5,1.09,12.0
+IAH-ORD,IAH,ORD,"Houston, TX","Chicago, IL",3324,25.5,1.14,13.2
+SEA-ORD,SEA,ORD,"Seattle, WA","Chicago, IL",3409,25.4,0.73,12.5
+DEN-LAX,DEN,LAX,"Denver, CO","Los Angeles, CA",3988,25.4,0.4,11.1
+LGA-ATL,LGA,ATL,"New York, NY","Atlanta, GA",4045,25.2,3.78,9.5
+DEN-SLC,DEN,SLC,"Denver, CO","Salt Lake City, UT",3919,25.2,0.15,9.5
+PHL-ATL,PHL,ATL,"Philadelphia, PA","Atlanta, GA",3196,25.0,2.28,10.5
+SEA-PHX,SEA,PHX,"Seattle, WA","Phoenix, AZ",3495,24.9,0.37,7.2
+LAX-JFK,LAX,JFK,"Los Angeles, CA","New York, NY",5288,24.5,2.65,10.2
+LAX-DFW,LAX,DFW,"Los Angeles, CA","Dallas/Fort Worth, TX",3194,24.3,1.53,13.9
+BOS-LGA,BOS,LGA,"Boston, MA","New York, NY",4035,24.2,5.68,10.2
+ORD-DTW,ORD,DTW,"Chicago, IL","Detroit, MI",3327,24.1,2.4,11.4
+MSP-DEN,MSP,DEN,"Minneapolis, MN","Denver, CO",3209,24.0,0.37,10.1
+MCO-SJU,MCO,SJU,"Orlando, FL","San Juan, PR",3380,23.9,0.8,9.7
+DEN-MSP,DEN,MSP,"Denver, CO","Minneapolis, MN",3220,23.9,0.37,8.6
+SLC-DEN,SLC,DEN,"Salt Lake City, UT","Denver, CO",3921,23.2,0.28,7.3
+DTW-ORD,DTW,ORD,"Detroit, MI","Chicago, IL",3330,23.0,2.46,12.5
+SEA-ANC,SEA,ANC,"Seattle, WA","Anchorage, AK",3811,22.8,0.29,4.9
+TPA-ATL,TPA,ATL,"Tampa, FL","Atlanta, GA",3233,22.5,0.84,8.7
+LAX-ORD,LAX,ORD,"Los Angeles, CA","Chicago, IL",4243,22.3,0.9,8.0
+EWR-ATL,EWR,ATL,"Newark, NJ","Atlanta, GA",3056,22.0,3.44,10.7
+LAX-PHX,LAX,PHX,"Los Angeles, CA","Phoenix, AZ",3746,21.6,0.27,7.0
+SJU-MCO,SJU,MCO,"San Juan, PR","Orlando, FL",3371,21.4,0.83,8.5
+LAX-DEN,LAX,DEN,"Los Angeles, CA","Denver, CO",3974,21.2,0.33,7.1
+PHX-LAX,PHX,LAX,"Phoenix, AZ","Los Angeles, CA",3700,21.1,0.24,6.3
+HNL-LAX,HNL,LAX,"Honolulu, HI","Los Angeles, CA",3047,19.8,0.72,7.5
+SEA-LAX,SEA,LAX,"Seattle, WA","Los Angeles, CA",4118,19.5,0.19,4.2
+PHX-SEA,PHX,SEA,"Phoenix, AZ","Seattle, WA",3486,19.5,0.46,3.4
+ITO-HNL,ITO,HNL,"Hilo, HI","Honolulu, HI",3145,19.1,2.77,5.5
+HNL-ITO,HNL,ITO,"Honolulu, HI","Hilo, HI",3146,18.8,2.7,6.5
+LAX-SEA,LAX,SEA,"Los Angeles, CA","Seattle, WA",4116,18.1,0.32,0.5
+KOA-HNL,KOA,HNL,"Kona, HI","Honolulu, HI",3727,17.1,2.12,4.5
+HNL-LIH,HNL,LIH,"Honolulu, HI","Lihue, HI",3938,16.4,3.12,4.9
+HNL-KOA,HNL,KOA,"Honolulu, HI","Kona, HI",3727,15.9,1.82,5.0
+LAX-SMF,LAX,SMF,"Los Angeles, CA","Sacramento, CA",3184,15.6,0.09,2.2
+SMF-LAX,SMF,LAX,"Sacramento, CA","Los Angeles, CA",3201,15.3,0.16,1.5
+HNL-OGG,HNL,OGG,"Honolulu, HI","Kahului, HI",4907,14.9,1.28,3.9
+LIH-HNL,LIH,HNL,"Lihue, HI","Honolulu, HI",3936,14.0,3.43,2.8
+OGG-HNL,OGG,HNL,"Kahului, HI","Honolulu, HI",4908,13.6,1.45,2.1
+ANC-SEA,ANC,SEA,"Anchorage, AK","Seattle, WA",3813,11.9,0.52,-4.3

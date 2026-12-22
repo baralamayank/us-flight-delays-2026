@@ -1,0 +1,2 @@
+scheduled_flights,cancelled_flights,cancel_rate_pct,on_time_arrival_pct,avg_minutes_late_when_late,total_delay_hours,airlines,airports
+3652974,51366,1.41,75.8,73.4,1061468.0,13,358

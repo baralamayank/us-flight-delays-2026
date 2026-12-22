@@ -1,0 +1,47 @@
+airport,city,departures,late_departure_pct,cancel_rate_pct,avg_taxi_out_min,airspace_share_pct
+DAL,"Dallas, TX",35596,40.3,0.97,13.3,13.3
+MDW,"Chicago, IL",40230,36.6,1.05,14.7,16.2
+HOU,"Houston, TX",26848,34.8,0.58,13.2,15.6
+BNA,"Nashville, TN",59080,34.4,0.89,17.2,18.5
+SAN,"San Diego, CA",55004,33.5,1.0,22.2,23.4
+BWI,"Baltimore, MD",48374,32.8,1.7,16.2,21.0
+DFW,"Dallas/Fort Worth, TX",166019,31.5,1.89,19.2,13.1
+LAS,"Las Vegas, NV",85328,31.3,0.78,18.6,18.9
+SFO,"San Francisco, CA",80723,30.8,0.68,25.8,25.9
+AUS,"Austin, TX",46924,30.1,0.83,16.1,19.6
+STL,"St. Louis, MO",32232,29.2,1.02,12.4,20.3
+FLL,"Fort Lauderdale, FL",40081,28.5,1.6,18.4,23.3
+DEN,"Denver, CO",169430,28.4,0.53,20.4,18.3
+CLT,"Charlotte, NC",92613,28.4,1.05,21.6,15.7
+MSY,"New Orleans, LA",22580,28.2,0.97,14.3,17.4
+MCO,"Orlando, FL",75098,27.9,1.17,19.2,22.3
+DCA,"Washington, DC",72382,27.4,3.99,23.4,22.1
+MIA,"Miami, FL",52393,27.3,1.35,20.8,20.6
+PHX,"Phoenix, AZ",95747,26.8,0.48,16.9,18.1
+ORD,"Chicago, IL",197563,26.6,2.02,28.7,19.9
+PHL,"Philadelphia, PA",58022,26.1,2.87,22.9,22.6
+LGA,"New York, NY",66411,25.1,4.07,27.4,28.7
+TPA,"Tampa, FL",35712,24.8,1.04,15.7,21.4
+BOS,"Boston, MA",77329,24.8,2.74,21.4,25.9
+SJC,"San Jose, CA",22595,23.9,0.48,14.7,23.6
+SNA,"Santa Ana, CA",23212,23.7,0.79,16.5,25.9
+SEA,"Seattle, WA",91062,23.6,0.49,22.5,24.9
+SMF,"Sacramento, CA",29489,23.3,0.5,14.1,21.2
+IAH,"Houston, TX",59759,23.3,0.65,20.3,23.7
+JFK,"New York, NY",52341,23.2,3.81,29.8,28.9
+ATL,"Atlanta, GA",162721,22.9,1.15,17.4,23.1
+MCI,"Kansas City, MO",27117,22.7,1.04,14.5,21.6
+RDU,"Raleigh/Durham, NC",28253,22.7,1.95,17.6,24.2
+SAT,"San Antonio, TX",20215,22.4,0.94,13.3,17.4
+LAX,"Los Angeles, CA",99331,22.3,0.65,18.7,24.5
+PIT,"Pittsburgh, PA",22586,20.6,1.88,15.9,26.6
+DTW,"Detroit, MI",59994,20.3,1.31,17.4,21.3
+CMH,"Columbus, OH",23557,19.8,1.62,14.9,28.8
+IND,"Indianapolis, IN",25099,19.7,1.6,14.7,27.7
+CLE,"Cleveland, OH",21743,19.4,1.97,15.1,28.8
+PDX,"Portland, OR",36442,19.3,0.54,16.5,26.3
+EWR,"Newark, NJ",60246,18.6,3.1,24.9,28.2
+MSP,"Minneapolis, MN",62559,18.4,0.68,17.1,22.1
+IAD,"Washington, DC",30393,17.4,1.1,22.9,28.8
+SLC,"Salt Lake City, UT",60110,17.1,0.4,18.5,23.3
+HNL,"Honolulu, HI",29339,16.2,1.64,17.0,16.5
